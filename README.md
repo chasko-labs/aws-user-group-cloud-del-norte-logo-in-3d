@@ -1,5 +1,7 @@
 # aws-user-group-cloud-del-norte-logo-in-3d
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 interactive 3d cloud del norte aws user group lone-star logo. shipped as a `<cdn-star-logo>` web component backed by a procedural babylon.js scene — a 5-pointed extruded star surrounded by a ring of 12 emissive bulb spheres, each with its own point light, glow layer, and staggered breathing pulse.
 
 ## demo
